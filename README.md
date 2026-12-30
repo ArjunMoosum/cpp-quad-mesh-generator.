@@ -1,4 +1,4 @@
-# C++ Boundary-Aligned Quadrilateral Mesh Generator
+# C++ Advanced Quadrilateral Mesh Generation
 
 A small, original **educational portfolio project** demonstrating structured quadrilateral meshing of a four-sided 2D domain. It uses **Coons transfinite interpolation** between four compatible boundary curves, producing consistent i/j mesh flow rather than arbitrary quad orientations.
 
