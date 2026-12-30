@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(quad_mesh_demo LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(quad_mesh src/main.cpp)
+enable_testing()
+add_test(NAME rectangular_grid COMMAND quad_mesh rectangle 8 6 test_rectangle.vtk)
+add_test(NAME curved_grid COMMAND quad_mesh curved 12 8 test_curved.vtk)
